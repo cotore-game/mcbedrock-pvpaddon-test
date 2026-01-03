@@ -1,1 +1,2 @@
 # mcbedrock-pvpaddon-test
+TypeScriptで作成したMinecraft統合版のアドオンのテスト。

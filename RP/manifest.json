@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "PVP System Resource Pack",
+    "name": "PVP RP",
+    "uuid": "d4e1f067-0f9e-4aab-ad8d-9019ddb8d7c4",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "description": "Resource Module",
+      "type": "resources",
+      "uuid": "b93b7e34-4606-4797-a682-95e5072dd466",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "ee7cb29a-0b6e-40ea-bd61-354fe7bc35d1",
+      "version": [1, 0, 0]
+    }
+  ]
+}
