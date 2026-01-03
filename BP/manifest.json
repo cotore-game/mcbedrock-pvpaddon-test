@@ -1,0 +1,36 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Shop PVP System",
+    "name": "Shop PVP BP",
+    "uuid": "2bb8247a-1d34-47da-a0bd-8ef9ee070086",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "description": "Behavior Module",
+      "type": "data",
+      "uuid": "e9234fff-579d-43a3-bddb-52b3c766e3a9",
+      "version": [1, 0, 0]
+    },
+    {
+      "description": "Script Module",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "7d893a65-557c-478d-b883-e2c33783d526",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.10.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
+    }
+  ]
+}
